@@ -21,9 +21,9 @@
             <children>
                 <Label text="Nivel"/>
                 <ComboBox fx:id="cmbNivel" prefWidth="130.0"/>
-                <Button fx:id="btnNueva" text="Nueva partida" styleClass="primario" onAction="#nuevaPartida"/>
-                <Button fx:id="btnGuardar" text="Guardar partida" onAction="#guardarPartida"/>
-                <Button fx:id="btnContinuar" text="Continuar partida" onAction="#continuarPartida"/>
+                <Button fx:id="btnNueva" text="Nueva partida" styleClass="primario" onAction="#onNuevaPartida"/>
+                <Button fx:id="btnGuardar" text="Guardar partida" onAction="#onGuardarPartida"/>
+                <Button fx:id="btnContinuar" text="Continuar partida" onAction="#onContinuarPartida"/>
             </children>
         </HBox>
 
