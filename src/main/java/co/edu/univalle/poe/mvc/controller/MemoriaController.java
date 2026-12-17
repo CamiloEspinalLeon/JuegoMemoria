@@ -20,11 +20,7 @@ public class MemoriaController {
     @FXML
     private ComboBox<Nivel> cmbNivel;
     @FXML
-    private Button btnNuevaPartida;
-    @FXML
     private Button btnGuardarPartida;
-    @FXML
-    private Button btnContinuarPartida;
     @FXML
     private Label lblEstado;
     @FXML
