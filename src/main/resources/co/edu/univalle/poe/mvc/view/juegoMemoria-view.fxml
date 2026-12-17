@@ -21,16 +21,16 @@
             <children>
                 <Label text="Nivel"/>
                 <ComboBox fx:id="cmbNivel" prefWidth="130.0"/>
-                <Button fx:id="btnNueva" text="Nueva partida" styleClass="primario" onAction="#onNuevaPartida"/>
-                <Button fx:id="btnGuardar" text="Guardar partida" onAction="#onGuardarPartida"/>
-                <Button fx:id="btnContinuar" text="Continuar partida" onAction="#onContinuarPartida"/>
+                <Button fx:id="btnNuevaPartida" text="Nueva partida" styleClass="primario" onAction="#onNuevaPartida"/>
+                <Button fx:id="btnGuardarPartida" text="Guardar partida" onAction="#onGuardarPartida"/>
+                <Button fx:id="btnContinuarPartida" text="Continuar partida" onAction="#onContinuarPartida"/>
             </children>
         </HBox>
 
-        <Label fx:id="lblInfo" maxWidth="Infinity" styleClass="info"/>
+        <Label fx:id="lblEstado" maxWidth="Infinity" styleClass="info"/>
         <Label fx:id="lblMensaje" maxWidth="Infinity" styleClass="mensaje"/>
 
-        <GridPane fx:id="tablero" hgap="10.0" vgap="10.0" alignment="CENTER"/>
+        <GridPane fx:id="gridTablero" hgap="10.0" vgap="10.0" alignment="CENTER"/>
 
         <HBox spacing="18.0" alignment="CENTER" styleClass="leyenda">
             <children>
