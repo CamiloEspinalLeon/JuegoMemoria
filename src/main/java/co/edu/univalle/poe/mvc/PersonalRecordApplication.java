@@ -11,8 +11,8 @@ public class PersonalRecordApplication extends Application {
     @Override
     public void start(Stage stage) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(PersonalRecordApplication.class.getResource("view/juegoMemoria-view.fxml"));
-        Scene scene = new Scene(fxmlLoader.load(), 320, 240);
-        stage.setTitle("Hello!");
+        Scene scene = new Scene(fxmlLoader.load(), 680, 560);
+        stage.setTitle("Bloques de memoria");
         stage.setScene(scene);
         stage.show();
     }
