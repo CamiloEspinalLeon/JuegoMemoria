@@ -114,9 +114,7 @@ public class MemoriaController {
 
         JuegoMemoria.Resultado res = juego.seleccionar(indice);
         switch (res) {
-            case IGNORADO -> {
-                return;
-            }
+            case IGNORADO -> { }
             case PRIMER_BLOQUE -> {
                 actualizarVista();
                 lblMensaje.setText("Selecciona el segundo bloque.");
@@ -132,7 +130,7 @@ public class MemoriaController {
             case NO_COINCIDE -> {
                 actualizarVista();
                 lblMensaje.setText("No coinciden. Espera un segundo...");
-                /** Pausa de 1 segundo para que se vean antes de ocultarlos. */
+                // Pausa de 1 segundo para que se vean antes de ocultarlos. //
                 pausa = new PauseTransition(Duration.seconds(1));
                 pausa.setOnFinished(e -> {
                     juego.ocultarFallo();
